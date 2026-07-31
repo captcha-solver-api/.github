@@ -10,7 +10,7 @@ API for automatic captcha solving in automated tests, accessibility tools, and o
 ## Supported captcha types
 
 - [Google reCAPTCHA solver](https://captcha-solver.com/en/docs/captcha-types#recaptcha-v2)
-- [Image CAPTCHA solver]()
+- [Image CAPTCHA solver](https://captcha-solver.com/en/docs/captcha-types#image-to-text)
 - [Cloudflare Turnstile captcha solver](https://captcha-solver.com/en/docs/captcha-types#cloudflare-turnstile)
 - [Any captcha solver](https://captcha-solver.com/en/docs/captcha-types)
 
